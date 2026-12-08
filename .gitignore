@@ -1,0 +1,14 @@
+# Installed packages: never pushed, everyone runs npm install
+node_modules/
+
+# Secrets: the admin password lives here, never push it
+.env
+
+# Created on every test run
+**/test-results/
+**/reports/
+**/allure-results/
+**/allure-report/
+**/screenshots/
+**/blob-report/
+**/playwright/.cache/
